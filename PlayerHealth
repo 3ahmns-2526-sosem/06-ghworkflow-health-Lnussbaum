@@ -1,0 +1,11 @@
+## Beschreibung
+In diesem Feature soll ein einfaches PlayerHealth-Script erstellt werden.
+Das Script speichert Lebenspunkte und enthaelt eine Methode, mit der Schaden abgezogen werden kann.
+## Acceptance Criteria- [ ] Neues Repository wurde aus dem eigenen Unity-Template erstellt- [ ] Script liegt unter Assets/MyGame/Scripts
+Seite 1
+- [ ] Script heisst PlayerHealth.cs
+- [ ] Script enthaelt eine Variable health
+- [ ] Script enthaelt eine Methode TakeDamage
+- [ ] TakeDamage reduziert health
+- [ ] Aenderung wurde auf einem Feature Branch umgesetzt
+- [ ] Feature Branch wurde nach main gemerged
